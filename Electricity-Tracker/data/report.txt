@@ -1,0 +1,29 @@
+ELECTRICITY USAGE REPORT
+========================
+
+Resident ID: 1
+Name: Ravi Das
+Meter Number: M001
+Month 1: 80 units
+Month 2: 0 units
+Month 3: 90 units
+Total Usage: 170 units
+------------------------
+Resident ID: 2
+Name: sita
+Meter Number: M002
+Month 1: Not recorded
+Month 2: Not recorded
+Month 3: Not recorded
+Total Usage: 0 units
+------------------------
+Resident ID: 3
+Name: Kiran
+Meter Number: M003
+Month 1: 50 units
+Month 2: Not recorded
+Month 3: Not recorded
+Total Usage: 50 units
+------------------------
+Grand Total Usage: 220 units
+Total Missing Months: 5
